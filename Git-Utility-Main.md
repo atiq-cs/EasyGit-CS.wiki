@@ -1,0 +1,1 @@
+A git utility that supports multiple accounts for git activities i.e., commits, pushes.
