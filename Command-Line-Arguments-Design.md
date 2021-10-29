@@ -20,6 +20,10 @@ To also update files of last commit along with the message
 
     GitUtil push mod --amend
 
+A force push is prevented if somebody pushed change into the repository after last push.
+
+## Check Information on Current Committer
+
 To view current author,
 
     GitUtil info
