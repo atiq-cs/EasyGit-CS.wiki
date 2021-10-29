@@ -1,0 +1,25 @@
+## No force push
+Essentially this create a new commit and pushes it without any problem.
+
+Push only modified files
+
+    GitUtil push mod
+    # Or
+    GitUtil push modified
+
+will ask for a commit message if a commit file path is not specified in settings (json file).
+
+## Force push
+Since we are modifying a previous commit a force push is required.
+
+Edit last commit message and force push.
+
+    GitUtil push message
+
+To also update files of last commit along with the message
+
+    GitUtil push mod --amend
+
+To view current author,
+
+    GitUtil info
