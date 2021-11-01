@@ -24,6 +24,11 @@ A force push is prevented if somebody pushed change into the repository after la
 
 ## Check Information on Current Committer
 
-To view current author,
+To view current author and repository info,
 
-    GitUtil info
+    $ GitUtil info
+    Local Repo: D:\Code\FunApp
+    Author: Cool Geek
+    Email: too_cool@coder.com
+    Branch: refs/heads/dev
+    SHA: 456be7676
