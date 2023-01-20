@@ -24,6 +24,16 @@ To also update files of last commit along with the message
 
 A force push is prevented if somebody pushed change into the repository after last push.
 
+## Branch Commands
+We only have following branch operation,
+
+    $ GitUtil branch init
+
+This completes following operations in batch,
+* Renames current branch to default branch.
+* Pushes the new branch to upstream.
+* Deletes the old branch from upstream.
+
 ## Check Information on Current Committer
 
 To view current author and repository info,
