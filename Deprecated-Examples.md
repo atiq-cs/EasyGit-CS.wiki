@@ -1,3 +1,5 @@
+## Loading User Credentials
+
 Previously we used to do it this way,
 
 ```csharp
@@ -37,5 +39,17 @@ public async Task Load(string fullNameFromRepo, string emailFromRepo, string rep
 
   if (fullNameFromRepo != UserCred.FullName || emailFromRepo != UserCred.Email)
     throw new InvalidOperationException("Inavlid user name or email in git config!");
+}
+```
+
+## Lazy Loading JsonConfig
+Before making Json Reading mandatory (putting it on constructor), we utilized this method `InstantiateJsonConfig()`,  
+
+```csharp
+private void InstantiateJsonConfig() {
+  if (Config == null) {
+    Config = new JsonConfig(Repo.Config.Get<string>("user.name").Value, Repo.Config.
+      Get<string>("user.email").Value, GetRepoPath());
+  }
 }
 ```
