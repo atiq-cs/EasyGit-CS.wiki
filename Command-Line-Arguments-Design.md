@@ -1,3 +1,16 @@
+New CLA Design,
+Push modified files,
+
+    GitUtil push
+
+Push all files,
+
+    GitUtil push --all
+
+Push single file,
+
+    GitUtil push --singlefile file_path
+
 TODO: update this doc based on c4871660f
 
 ## No force push
