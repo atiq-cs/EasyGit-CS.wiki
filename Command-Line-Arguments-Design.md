@@ -1,4 +1,5 @@
-New CLA Design,
+**New CLA Design**
+
 Push modified files,
 
     GitUtil push
@@ -57,3 +58,9 @@ To view current author and repository info,
     Email: too_cool@coder.com
     Branch: refs/heads/dev
     SHA: 456be7676
+
+
+**POSIX Style Arguments**  
+We can't exactly conform to POSIX style arguments due to design of `System.CommandLine`. Dashes ('-') are removed from argument names, names for example, '--repo-path' is not supported. Hence, we have ''--repo-path'.
+
+May be some more info can be found on commit logs.
